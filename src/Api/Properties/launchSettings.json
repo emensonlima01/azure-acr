@@ -4,19 +4,40 @@
     "Development": {
       "commandName": "Project",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ExchangeRateProvider__BaseUrl": "https://economia.awesomeapi.com.br/",
+        "ExchangeRateProvider__TimeoutSeconds": "10",
+        "ExchangeRateProvider__Path": "json/last/USD-BRL",
+        "ExchangeRateProvider__ResponseKey": "USDBRL",
+        "ExchangeRateProvider__From": "USD",
+        "ExchangeRateProvider__To": "BRL",
+        "Logging__LogLevel__Default": "Information"
       }
     },
     "Staging": {
       "commandName": "Project",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Staging"
+        "ASPNETCORE_ENVIRONMENT": "Staging",
+        "ExchangeRateProvider__BaseUrl": "https://economia.awesomeapi.com.br/",
+        "ExchangeRateProvider__TimeoutSeconds": "10",
+        "ExchangeRateProvider__Path": "json/last/USD-BRL",
+        "ExchangeRateProvider__ResponseKey": "USDBRL",
+        "ExchangeRateProvider__From": "USD",
+        "ExchangeRateProvider__To": "BRL",
+        "Logging__LogLevel__Default": "Information"
       }
     },
     "Production": {
       "commandName": "Project",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Production"
+        "ASPNETCORE_ENVIRONMENT": "Production",
+        "ExchangeRateProvider__BaseUrl": "https://economia.awesomeapi.com.br/",
+        "ExchangeRateProvider__TimeoutSeconds": "10",
+        "ExchangeRateProvider__Path": "json/last/USD-BRL",
+        "ExchangeRateProvider__ResponseKey": "USDBRL",
+        "ExchangeRateProvider__From": "USD",
+        "ExchangeRateProvider__To": "BRL",
+        "Logging__LogLevel__Default": "Warning"
       }
     }
   }
